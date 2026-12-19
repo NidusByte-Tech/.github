@@ -34,11 +34,11 @@ NidusByte is the parent brand for a family of native desktop apps. Every product
 
 | Product | What it does | Built with |
 |---|---|---|
-| [**Tarkon**](https://github.com/berksemerci/tarkon) | Discover, install, optimize and run local AI models from Hugging Face. Desktop app and CLI. | Rust, Tauri, React |
-| [**Papirus**](https://github.com/berksemerci/papirus) | Offline document toolkit: merge, split, compress, convert, OCR, sign and redact PDFs. | Python |
-| [**Netalp**](https://github.com/berksemerci/netalp) | Network repair tool: diagnose connections, flush DNS, renew IP, switch DNS providers, manage the proxy. | Rust |
-| [**Yontu**](https://github.com/berksemerci/yontu) | Local video conversion and compression. | Rust |
-| [**Imperk**](https://github.com/berksemerci/imperk) | Desktop timer that schedules shutdown, restart or sleep. | Go |
+| [**Tarkon**](https://github.com/NidusByte-Tech/tarkon) | Discover, install, optimize and run local AI models from Hugging Face. Desktop app and CLI. | Rust, Tauri, React |
+| [**Papirus**](https://github.com/NidusByte-Tech/papirus) | Offline document toolkit: merge, split, compress, convert, OCR, sign and redact PDFs. | Python |
+| [**Netalp**](https://github.com/NidusByte-Tech/netalp) | Network repair tool: diagnose connections, flush DNS, renew IP, switch DNS providers, manage the proxy. | Rust |
+| [**Yontu**](https://github.com/NidusByte-Tech/yontu) | Local video conversion and compression. | Rust |
+| [**Imperk**](https://github.com/NidusByte-Tech/imperk) | Desktop timer that schedules shutdown, restart or sleep. | Go |
 
 ### Contributing
 
@@ -59,11 +59,11 @@ NidusByte, yerel (native) masaüstü uygulamalarından oluşan bir ailenin üst 
 
 | Ürün | Ne yapar | Teknoloji |
 |---|---|---|
-| [**Tarkon**](https://github.com/berksemerci/tarkon) | Hugging Face'teki yerel yapay zekâ modellerini bulur, kurar, optimize eder ve çalıştırır. Masaüstü uygulaması ve CLI. | Rust, Tauri, React |
-| [**Papirus**](https://github.com/berksemerci/papirus) | Çevrimdışı belge araç seti: PDF birleştirme, bölme, sıkıştırma, dönüştürme, OCR, imzalama ve karartma. | Python |
-| [**Netalp**](https://github.com/berksemerci/netalp) | Ağ onarım aracı: bağlantı sorunlarını bulur, DNS önbelleğini temizler, IP yeniler, DNS sağlayıcısını değiştirir, proxy'yi yönetir. | Rust |
-| [**Yontu**](https://github.com/berksemerci/yontu) | Yerel video dönüştürme ve sıkıştırma. | Rust |
-| [**Imperk**](https://github.com/berksemerci/imperk) | Bilgisayarı belirlenen süre sonunda ya da saatte kapatan, yeniden başlatan veya uyku moduna alan zamanlayıcı. | Go |
+| [**Tarkon**](https://github.com/NidusByte-Tech/tarkon) | Hugging Face'teki yerel yapay zekâ modellerini bulur, kurar, optimize eder ve çalıştırır. Masaüstü uygulaması ve CLI. | Rust, Tauri, React |
+| [**Papirus**](https://github.com/NidusByte-Tech/papirus) | Çevrimdışı belge araç seti: PDF birleştirme, bölme, sıkıştırma, dönüştürme, OCR, imzalama ve karartma. | Python |
+| [**Netalp**](https://github.com/NidusByte-Tech/netalp) | Ağ onarım aracı: bağlantı sorunlarını bulur, DNS önbelleğini temizler, IP yeniler, DNS sağlayıcısını değiştirir, proxy'yi yönetir. | Rust |
+| [**Yontu**](https://github.com/NidusByte-Tech/yontu) | Yerel video dönüştürme ve sıkıştırma. | Rust |
+| [**Imperk**](https://github.com/NidusByte-Tech/imperk) | Bilgisayarı belirlenen süre sonunda ya da saatte kapatan, yeniden başlatan veya uyku moduna alan zamanlayıcı. | Go |
 
 ### Katkı
 
