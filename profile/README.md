@@ -1,10 +1,19 @@
 <div align="center">
 
-# NidusByte
-
-**Native by Nature. Intelligent by Design.**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/primary-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/primary-light.png" />
+  <img src="assets/primary-light.png" alt="NidusByte: Native by Nature. Intelligent by Design." width="360" />
+</picture>
 
 Local-first, privacy-focused, open-source desktop software for Windows, macOS and Linux.
+
+![Turquoise](https://img.shields.io/badge/%2330D5C8-30D5C8?style=flat-square)
+![Olive](https://img.shields.io/badge/%23A4AD80-A4AD80?style=flat-square)
+![Deep Turquoise](https://img.shields.io/badge/%230D9488-0D9488?style=flat-square)
+![Deep Olive](https://img.shields.io/badge/%23626D43-626D43?style=flat-square)
+![Carbon](https://img.shields.io/badge/%230D1117-0D1117?style=flat-square)
+![Ivory](https://img.shields.io/badge/%23F3F5EF-F3F5EF?style=flat-square)
 
 [English](#english) · [Türkçe](#türkçe)
 
