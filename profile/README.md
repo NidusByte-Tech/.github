@@ -1,0 +1,69 @@
+<div align="center">
+
+# NidusByte
+
+**Native by Nature. Intelligent by Design.**
+
+Local-first, privacy-focused, open-source desktop software for Windows, macOS and Linux.
+
+[English](#english) · [Türkçe](#türkçe)
+
+</div>
+
+---
+
+## English
+
+NidusByte is the parent brand for a family of native desktop apps. Every product follows the same principles:
+
+- **Native:** fast, lightweight apps built with Rust, Go and Python, running on Windows, macOS and Linux.
+- **Local-first:** your files and data stay on your computer. No sign-up, no cloud required.
+- **Private:** no telemetry, no tracking.
+- **Open source:** free to use, with the code open for anyone to read.
+
+### Products
+
+| Product | What it does | Built with |
+|---|---|---|
+| [**Tarkon**](https://github.com/berksemerci/tarkon) | Discover, install, optimize and run local AI models from Hugging Face. Desktop app and CLI. | Rust, Tauri, React |
+| [**Papirus**](https://github.com/berksemerci/papirus) | Offline document toolkit: merge, split, compress, convert, OCR, sign and redact PDFs. | Python |
+| [**Netalp**](https://github.com/berksemerci/netalp) | Network repair tool: diagnose connections, flush DNS, renew IP, switch DNS providers, manage the proxy. | Rust |
+| [**Yontu**](https://github.com/berksemerci/yontu) | Local video conversion and compression. | Rust |
+| [**Imperk**](https://github.com/berksemerci/imperk) | Desktop timer that schedules shutdown, restart or sleep. | Go |
+
+### Contributing
+
+Anyone can open issues and pull requests on our public repositories. Changes are merged only after review by the maintainers.
+
+---
+
+## Türkçe
+
+NidusByte, yerel (native) masaüstü uygulamalarından oluşan bir ailenin üst markasıdır. Tüm ürünler aynı ilkelere bağlıdır:
+
+- **Yerel:** Rust, Go ve Python ile geliştirilmiş, Windows, macOS ve Linux'ta çalışan hızlı ve hafif uygulamalar.
+- **Önce yerel:** Dosyaların ve verilerin bilgisayarında kalır. Kayıt ya da bulut gerekmez.
+- **Gizli:** Telemetri yok, takip yok.
+- **Açık kaynak:** Ücretsiz kullanılır, kodu herkesin incelemesine açıktır.
+
+### Ürünler
+
+| Ürün | Ne yapar | Teknoloji |
+|---|---|---|
+| [**Tarkon**](https://github.com/berksemerci/tarkon) | Hugging Face'teki yerel yapay zekâ modellerini bulur, kurar, optimize eder ve çalıştırır. Masaüstü uygulaması ve CLI. | Rust, Tauri, React |
+| [**Papirus**](https://github.com/berksemerci/papirus) | Çevrimdışı belge araç seti: PDF birleştirme, bölme, sıkıştırma, dönüştürme, OCR, imzalama ve karartma. | Python |
+| [**Netalp**](https://github.com/berksemerci/netalp) | Ağ onarım aracı: bağlantı sorunlarını bulur, DNS önbelleğini temizler, IP yeniler, DNS sağlayıcısını değiştirir, proxy'yi yönetir. | Rust |
+| [**Yontu**](https://github.com/berksemerci/yontu) | Yerel video dönüştürme ve sıkıştırma. | Rust |
+| [**Imperk**](https://github.com/berksemerci/imperk) | Bilgisayarı belirlenen süre sonunda ya da saatte kapatan, yeniden başlatan veya uyku moduna alan zamanlayıcı. | Go |
+
+### Katkı
+
+Açık repolarımızda herkes issue ve pull request açabilir. Değişiklikler, bakımcıların incelemesinden sonra birleştirilir.
+
+---
+
+<div align="center">
+
+📧 [info@nidusbyte.com](mailto:info@nidusbyte.com) · 📍 Türkiye
+
+</div>
